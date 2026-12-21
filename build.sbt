@@ -116,6 +116,7 @@ ThisBuild / developers := List(
 
 ThisBuild / tlCiScalafmtCheck := true
 ThisBuild / tlCiReleaseBranches := Seq("master")
+ThisBuild / githubWorkflowOSes := Seq("ubuntu-24.04")
 ThisBuild / mergifyStewardConfig := Some(
   MergifyStewardConfig(
     author = "typelevel-steward[bot]",
